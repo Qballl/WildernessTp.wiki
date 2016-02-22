@@ -3,6 +3,7 @@ Welcome to the WildernessTp wiki!
 Commands:
 /Wild
 /Wild [player]
+/wildtp reload
 
 Permissions:
 wild.wildtp Give access to /wild
